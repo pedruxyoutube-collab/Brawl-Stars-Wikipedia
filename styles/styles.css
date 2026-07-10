@@ -1,0 +1,46 @@
+body {
+    background-color:#07b0f2;
+}
+
+h3 , h4 {
+    color:gray;
+    font-size:20px;
+    font-family: 'Arimo';
+}
+    
+h5 , h6 {
+    font-size:30px;
+    font-family: 'Arimo';
+}
+
+h1, h2, a {
+    font-family: 'Arimo';
+}
+
+a {
+    color:blue
+}
+
+ul {
+    font-family: 'Arimo';
+}
+
+.carousel-inner {
+    width: 20%;
+}
+   
+body {
+    cursor: crosshair;
+}
+
+.fim {
+    color: white;
+    background-color: blue;
+}
+
+button {
+    background-color: #002a61;
+}
+
+
+ 
